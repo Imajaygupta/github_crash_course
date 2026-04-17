@@ -19,3 +19,10 @@ If you are also learning Terraform or DevOps, let’s connect and grow together 
 
 #Terraform #DevOps #CloudComputing #InfrastructureAsCode #LearningJourney #CareerGrowth #AWS #Azure
 
+  master
+PS C:\Users\A973116\Documents\Github Action\Project 1\1> git branch -D checkout
+Deleted branch checkout (was 8b32d2c).
+PS C:\Users\A973116\Documents\Github Action\Project 1\1> git branch
+* feature-1
+  master
+PS C:\Users\A973116\Documents\Github Action\Project 1\1>   
